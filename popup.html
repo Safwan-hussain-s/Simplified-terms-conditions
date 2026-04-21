@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simplified Terms &amp; Conditions</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup-shell">
+      <section class="popup-hero">
+        <div class="popup-brand">
+          <img src="icons/icon-48.png" alt="Plain English Policies icon" class="popup-logo" />
+          <div>
+            <p class="eyebrow">Simplified Terms &amp; Conditions</p>
+            <h1>Readable legal pages</h1>
+          </div>
+        </div>
+        <p id="status" class="copy">Checking this page for a detected agreement.</p>
+      </section>
+      <section class="popup-card">
+        <div class="popup-stat-row">
+          <div>
+            <p class="popup-label">Current page</p>
+            <p id="pageHost" class="popup-value">Waiting for detection</p>
+          </div>
+          <div>
+            <p class="popup-label">Risk</p>
+            <p id="riskBadge" class="popup-badge popup-badge-muted">Not scanned</p>
+          </div>
+        </div>
+        <button id="openSidebar" class="primary-btn" type="button" disabled>Open sidebar summary</button>
+      </section>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
